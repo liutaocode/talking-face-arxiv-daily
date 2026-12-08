@@ -21,6 +21,10 @@ Current Search Keywords: `Talking Face`, `Talking Head`, `Visual Dubbing`, `Face
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-07**|**EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders**|Ananta R. Bhattarai et.al.|[2612.11716](http://arxiv.org/abs/2612.11716)|null|
+|**2026-12-07**|**Factor Forcing: Distillation Beyond Teacher Matching for Streaming Talking Avatars**|Zhizhuo Yin et.al.|[2612.10571](http://arxiv.org/abs/2612.10571)|null|
+|**2026-12-06**|**SoK: The Practical Robustness Frontier: Cost-Aware Vulnerability Analysis for Deepfake Detectors**|Shaikh Akib Shahriyar et.al.|[2612.09263](http://arxiv.org/abs/2612.09263)|null|
+|**2026-12-05**|**D-CMEG: Learning Deformable Cross-Modal Emotion Graphs for Talking Head Emotion Editing**|Haijie Yang et.al.|[2612.08696](http://arxiv.org/abs/2612.08696)|null|
 |**2026-12-04**|**DYNAMITE: An Audio-Driven Talking Head Dataset with Natural Head Pose and Gaze**|Xiangwei Shi et.al.|[2612.07516](http://arxiv.org/abs/2612.07516)|null|
 |**2026-12-03**|**A Measure of Cross-Modal Deviation: Quantifying Adherence to Cross-Modal Patterns in the Comparison of Multimodal Datasets**|Mads Benjamin Nielsen et.al.|[2612.05705](http://arxiv.org/abs/2612.05705)|null|
 |**2026-12-03**|**Lip Readers Are Good Teachers but Blind Critics: Lip-Reading-Supervised Latent Diffusion for a Photoreal Digital Human**|Kaloyan Chernev et.al.|[2612.05183](http://arxiv.org/abs/2612.05183)|null|
