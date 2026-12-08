@@ -8,7 +8,7 @@ layout: default
 [![Issues][issues-shield]][issues-url]
 
 # Talking-Face Research Papers
-### Automatically Updated on 2026.12.06
+### Automatically Updated on 2026.12.08
 Current Search Keywords: `Talking Face`, `Talking Head`, `Visual Dubbing`, `Face Genertation`, `Lip Sync`, `Talker`, `Portrait`, `Talking Video`, `Head Synthesis`, `Face Reenactment`, `Wav2Lip`, `Talking Avatar`, `Lip Generation`, `Lip-Synchronization`, `Portrait Animation`, `Facial Animation`, `Lip Expert`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -21,6 +21,7 @@ Current Search Keywords: `Talking Face`, `Talking Head`, `Visual Dubbing`, `Face
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**DYNAMITE: An Audio-Driven Talking Head Dataset with Natural Head Pose and Gaze**|Xiangwei Shi et.al.|[2612.07516](http://arxiv.org/abs/2612.07516)|null|
 |**2026-12-03**|**A Measure of Cross-Modal Deviation: Quantifying Adherence to Cross-Modal Patterns in the Comparison of Multimodal Datasets**|Mads Benjamin Nielsen et.al.|[2612.05705](http://arxiv.org/abs/2612.05705)|null|
 |**2026-12-03**|**Lip Readers Are Good Teachers but Blind Critics: Lip-Reading-Supervised Latent Diffusion for a Photoreal Digital Human**|Kaloyan Chernev et.al.|[2612.05183](http://arxiv.org/abs/2612.05183)|null|
 |**2026-12-02**|**KFCAvatar: Training-Free Keyframe Control for Talking Avatar Generation**|Yu Zhang et.al.|[2612.03219](http://arxiv.org/abs/2612.03219)|null|
