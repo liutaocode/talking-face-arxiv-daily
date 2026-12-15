@@ -8,7 +8,7 @@ layout: default
 [![Issues][issues-shield]][issues-url]
 
 # Talking-Face Research Papers
-### Automatically Updated on 2026.12.13
+### Automatically Updated on 2026.12.15
 Current Search Keywords: `Talking Face`, `Talking Head`, `Visual Dubbing`, `Face Genertation`, `Lip Sync`, `Talker`, `Portrait`, `Talking Video`, `Head Synthesis`, `Face Reenactment`, `Wav2Lip`, `Talking Avatar`, `Lip Generation`, `Lip-Synchronization`, `Portrait Animation`, `Facial Animation`, `Lip Expert`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -21,9 +21,12 @@ Current Search Keywords: `Talking Face`, `Talking Head`, `Visual Dubbing`, `Face
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-11**|**From Diffusion to Real Time: A Character-Agnostic Recipe for Distilling Audio-Driven Talking-Head Video into Small Autoregressive Avatars**|Andrija Petrović et.al.|[2612.18661](http://arxiv.org/abs/2612.18661)|null|
+|**2026-12-11**|**MyoFLAME: Inverse-Physics Muscle Activation for Statistical 3D Face Models**|Yixuan Shen et.al.|[2612.18467](http://arxiv.org/abs/2612.18467)|null|
 |**2026-12-08**|**Beyond Intelligibility: Minute-Long Lip-to-Speech**|Hayata Yuasa et.al.|[2612.12748](http://arxiv.org/abs/2612.12748)|null|
 |**2026-12-07**|**EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders**|Ananta R. Bhattarai et.al.|[2612.11716](http://arxiv.org/abs/2612.11716)|null|
 |**2026-12-07**|**Factor Forcing: Distillation Beyond Teacher Matching for Streaming Talking Avatars**|Zhizhuo Yin et.al.|[2612.10571](http://arxiv.org/abs/2612.10571)|null|
+|**2026-12-06**|**LightningHead: Audio-Driven DiT with Motion-Appearance Warping for Real-Time One-Shot Portrait Animation**|Yudi Ruan et.al.|[2612.19132](http://arxiv.org/abs/2612.19132)|null|
 |**2026-12-06**|**SoK: The Practical Robustness Frontier: Cost-Aware Vulnerability Analysis for Deepfake Detectors**|Shaikh Akib Shahriyar et.al.|[2612.09263](http://arxiv.org/abs/2612.09263)|null|
 |**2026-12-05**|**D-CMEG: Learning Deformable Cross-Modal Emotion Graphs for Talking Head Emotion Editing**|Haijie Yang et.al.|[2612.08696](http://arxiv.org/abs/2612.08696)|null|
 |**2026-12-04**|**DYNAMITE: An Audio-Driven Talking Head Dataset with Natural Head Pose and Gaze**|Xiangwei Shi et.al.|[2612.07516](http://arxiv.org/abs/2612.07516)|null|
