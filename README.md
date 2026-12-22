@@ -4,7 +4,7 @@
 [![Issues][issues-shield]][issues-url]
 
 # Talking-Face Research Papers
-### Automatically Updated on 2026.12.21
+### Automatically Updated on 2026.12.22
 Current Search Keywords: `Talking Face`, `Talking Head`, `Visual Dubbing`, `Face Genertation`, `Lip Sync`, `Talker`, `Portrait`, `Talking Video`, `Head Synthesis`, `Face Reenactment`, `Wav2Lip`, `Talking Avatar`, `Lip Generation`, `Lip-Synchronization`, `Portrait Animation`, `Facial Animation`, `Lip Expert`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -29,6 +29,7 @@ Current Search Keywords: `Talking Face`, `Talking Head`, `Visual Dubbing`, `Face
 |**2026-12-16**|**SyDH: An Audiovisual Speech Corpus of Audio-Driven Digital Humans**|Dinh Nam Pham et.al.|[2612.26353](http://arxiv.org/abs/2612.26353)|null|
 |**2026-12-15**|**FAVOR: Robust Audio-Visual 4D Face Reconstruction Under Occlusion**|Angeliki Tsinouka et.al.|[2612.24746](http://arxiv.org/abs/2612.24746)|null|
 |**2026-12-15**|**From Diffusion to Real Time: A Character-Agnostic Recipe for Distilling Audio-Driven Talking-Head Video into Small Autoregressive Avatars**|Andrija Petrović et.al.|[2612.18661](http://arxiv.org/abs/2612.18661)|null|
+|**2026-12-13**|**MultiEmoTalk: Disentangling Articulation and Emotion for Multilingual Emotional 3D Talking Head Generation**|Jiwon Lee et.al.|[2612.31699](http://arxiv.org/abs/2612.31699)|null|
 |**2026-12-11**|**MyoFLAME: Inverse-Physics Muscle Activation for Statistical 3D Face Models**|Yixuan Shen et.al.|[2612.18467](http://arxiv.org/abs/2612.18467)|null|
 |**2026-12-08**|**Beyond Intelligibility: Minute-Long Lip-to-Speech**|Hayata Yuasa et.al.|[2612.12748](http://arxiv.org/abs/2612.12748)|null|
 |**2026-12-07**|**EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders**|Ananta R. Bhattarai et.al.|[2612.11716](http://arxiv.org/abs/2612.11716)|null|
@@ -1185,7 +1186,7 @@ Current Search Keywords: `Talking Face`, `Talking Head`, `Visual Dubbing`, `Face
 |**2012-01-19**|**Progress in animation of an EMA-controlled tongue model for acoustic-visual speech synthesis**|Ingmar Steiner et.al.|[1201.4080](http://arxiv.org/abs/1201.4080)|null|
 |**2010-03-01**|**Re-verification of a Lip Synchronization Protocol using Robust Reachability**|Piotr Kordy et.al.|[1003.0431](http://arxiv.org/abs/1003.0431)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
 
 ## Image Animation
 
@@ -1360,7 +1361,7 @@ Current Search Keywords: `Talking Face`, `Talking Head`, `Visual Dubbing`, `Face
 |**2013-01-25**|**Measurements of Martian Dust Devil Winds with HiRISE**|David S. Choi et.al.|[1301.6130](http://arxiv.org/abs/1301.6130)|null|
 |**2010-01-04**|**Tutoring System for Dance Learning**|Rajkumar Kannan et.al.|[1001.0440](http://arxiv.org/abs/1001.0440)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
 
 Notes: 
 
