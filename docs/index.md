@@ -8,7 +8,7 @@ layout: default
 [![Issues][issues-shield]][issues-url]
 
 # Talking-Face Research Papers
-### Automatically Updated on 2026.12.22
+### Automatically Updated on 2026.12.23
 Current Search Keywords: `Talking Face`, `Talking Head`, `Visual Dubbing`, `Face Genertation`, `Lip Sync`, `Talker`, `Portrait`, `Talking Video`, `Head Synthesis`, `Face Reenactment`, `Wav2Lip`, `Talking Avatar`, `Lip Generation`, `Lip-Synchronization`, `Portrait Animation`, `Facial Animation`, `Lip Expert`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -21,6 +21,8 @@ Current Search Keywords: `Talking Face`, `Talking Head`, `Visual Dubbing`, `Face
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**AvatarSR: One-Step DiT for Real-Time Real-World Video Super-Resolution of Audio-Driven Talking Heads**|Lang Tian et.al.|[2612.36901](http://arxiv.org/abs/2612.36901)|null|
+|**2026-12-22**|**Does Everyone Smile the Same? Measuring Speaker-Emotion Interactions in Talking Face Generation**|Hao Yang et.al.|[2612.36501](http://arxiv.org/abs/2612.36501)|null|
 |**2026-12-18**|**PaperContract: Coordinated Paper-to-Video Generation and Localized Revision via a Persistent State**|Jingqi Wu et.al.|[2612.30112](http://arxiv.org/abs/2612.30112)|null|
 |**2026-12-16**|**SyDH: An Audiovisual Speech Corpus of Audio-Driven Digital Humans**|Dinh Nam Pham et.al.|[2612.26353](http://arxiv.org/abs/2612.26353)|null|
 |**2026-12-15**|**FAVOR: Robust Audio-Visual 4D Face Reconstruction Under Occlusion**|Angeliki Tsinouka et.al.|[2612.24746](http://arxiv.org/abs/2612.24746)|null|
