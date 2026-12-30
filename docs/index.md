@@ -8,7 +8,7 @@ layout: default
 [![Issues][issues-shield]][issues-url]
 
 # Talking-Face Research Papers
-### Automatically Updated on 2026.12.29
+### Automatically Updated on 2026.12.30
 Current Search Keywords: `Talking Face`, `Talking Head`, `Visual Dubbing`, `Face Genertation`, `Lip Sync`, `Talker`, `Portrait`, `Talking Video`, `Head Synthesis`, `Face Reenactment`, `Wav2Lip`, `Talking Avatar`, `Lip Generation`, `Lip-Synchronization`, `Portrait Animation`, `Facial Animation`, `Lip Expert`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -21,6 +21,8 @@ Current Search Keywords: `Talking Face`, `Talking Head`, `Visual Dubbing`, `Face
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**OR-Talk: Occlusion-Robust Lip Synchronization via Selective Appearance Transport**|Zhiming Gao et.al.|[2612.46199](http://arxiv.org/abs/2612.46199)|null|
+|**2026-12-29**|**Baram Technical Report: Real-Time Audio-Driven Talking-Avatar Video Generation**|Geonsu Lee et.al.|[2612.46015](http://arxiv.org/abs/2612.46015)|null|
 |**2026-12-26**|**RenderSync: Streaming FLAME-to-Gaussian Avatars with Renderer-Guided Audio-Driven Motion**|Mu-Ruei Tseng et.al.|[2612.42936](http://arxiv.org/abs/2612.42936)|null|
 |**2026-12-26**|**LTX2.5-SVS: Toward Streaming Joint Singing and Video Generation**|Gaobin Yang et.al.|[2612.42539](http://arxiv.org/abs/2612.42539)|null|
 |**2026-12-24**|**DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos**|Shengrong Gu et.al.|[2612.41409](http://arxiv.org/abs/2612.41409)|null|
